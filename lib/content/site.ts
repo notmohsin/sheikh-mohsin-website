@@ -140,7 +140,6 @@ export const EXPERIENCE: ExperienceItem[] = [
     description: [
       "Give campus tours to prospective students and their families, showing what studying and living at FLAME looks like day to day.",
       "Talk with prospective students about the move from school to college and help them work out whether FLAME is the right fit for them.",
-      "Talk to prospective students and answer their and their families' questions about FLAME.",
     ],
   },
   {
