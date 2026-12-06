@@ -49,6 +49,7 @@ describe("sitemap", () => {
     const publishedEntry = entries.find(
       (entry) => entry.url === `${SEO.url}/diary/published-entry`,
     );
+    const cvPage = entries.find((entry) => entry.url === `${SEO.url}/cv`);
     const cvPdf = entries.find((entry) => entry.url === `${SEO.url}/cv.pdf`);
 
     expect(urls).toEqual(
@@ -61,6 +62,7 @@ describe("sitemap", () => {
         `${SEO.url}/uses`,
         `${SEO.url}/music`,
         `${SEO.url}/guestbook`,
+        `${SEO.url}/cv`,
         `${SEO.url}/cv.pdf`,
         `${SEO.url}/diary`,
         `${SEO.url}/diary/published-entry`,
@@ -81,6 +83,7 @@ describe("sitemap", () => {
     expect(publishedEntry?.lastModified).toEqual(
       dateStringToUtcDate("2026-06-08"),
     );
+    expect(cvPage?.lastModified).toEqual(dateStringToUtcDate(SEO.updatedAt));
     expect(cvPdf?.lastModified).toEqual(cvLastModified);
   });
 });

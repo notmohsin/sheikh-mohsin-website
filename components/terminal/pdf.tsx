@@ -1,6 +1,7 @@
 import {
   IconDownload,
   IconExternalLink,
+  IconFileText,
   IconFileTypePdf,
 } from "@tabler/icons-react";
 import Link from "next/link";
@@ -28,6 +29,17 @@ export default function Pdf() {
       </div>
 
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold">
+        <Link
+          href="/cv"
+          className="inline-flex items-center gap-1.5 text-secondary underline decoration-secondary/40 underline-offset-2 hover:decoration-2 hover:decoration-secondary"
+        >
+          View interactive CV
+          <IconFileText
+            className="size-3.5"
+            stroke={1.5}
+            aria-hidden="true"
+          />
+        </Link>
         <Link
           href={CV_PATH}
           target="_blank"

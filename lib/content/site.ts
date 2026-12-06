@@ -117,6 +117,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Research Assistant — Blockchain",
     period: "Sept 2026 — Present",
     category: "research",
+    tags: ["research", "software"],
     description: [
       "Building CustodyChain under the guidance of Prof. Lokendra Vishwakarma: a permissioned Hyperledger Fabric ledger that keeps a tamper-evident chain of custody for criminal evidence.",
       "Reproduced a published Fabric chain-of-custody prototype and found that its records held free text but nothing tying a record to the evidence it described.",
@@ -135,9 +136,11 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Student Campus Ambassador",
     period: "Sept 2026 — Present",
     category: "teaching-writing",
+    tags: ["business"],
     description: [
       "Give campus tours to prospective students and their families, showing what studying and living at FLAME looks like day to day.",
       "Talk with prospective students about the move from school to college and help them work out whether FLAME is the right fit for them.",
+      "Talk to prospective students and answer their and their families' questions about FLAME.",
     ],
   },
   {
@@ -145,10 +148,12 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Research Intern (Summer Internship Program) — SSD Systems",
     period: "May 2026 — Present",
     category: "research",
+    tags: ["research", "software"],
     description: [
       "Learned SSD storage systems from first principles under Prof. Venkata Kalyan Tavva and compared recency- and frequency-based cache eviction strategies in the SimpleSSD-Standalone 2.0 simulator.",
       "Designed and implemented a spatial prefetching approach that predicts nearby address-translation entries from how data is grouped in flash; found and fixed a cache-order bug that caused newly loaded entries to evict one another before use.",
       "Investigated how ransomware write bursts interact with an SSD's internal cleanup process and assessed whether a targeted defense could form a new research contribution.",
+      "Delivered a full research report through regular reviews with faculty advisor and mentor; now lead author on a paper in progress on ML-based prefetching for the SSD Cached Mapping Table (CMT), which predicts upcoming address-translation accesses.",
     ],
   },
   {
@@ -156,6 +161,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Research — Taraksi (Silver Filigree)",
     period: "Sept 2025 — April 2026",
     category: "research",
+    tags: ["research", "business"],
     description: [
       "Studied, within a 13-member research team, how Taraksi silver filigree moved from a household craft to a commercial practice.",
       "Traced the craft's history and technique through literature, then designed field surveys and semi-structured interviews to capture how artisans describe the shift from craft to commerce.",
@@ -167,6 +173,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "QA Testing Intern",
     period: "Jul 2025 — Aug 2025",
     category: "engineering",
+    tags: ["software"],
     description: [
       "Tested frontend and backend features before release, focusing on edge cases that could break real user flows rather than checking only the happy path.",
       "Wrote reproducible bug reports with exact steps and expected-versus-actual behavior, giving developers a clear path from discovery to triage.",
@@ -178,9 +185,11 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Research and Operations Intern",
     period: "May 2025 — Jul 2025",
     category: "engineering",
+    tags: ["business", "research"],
     description: [
       "Traced donation and redistribution data through the sorting pipeline, isolated stages that created backlog, and built structured datasets and visual summaries to support allocation decisions.",
       "Tested data patterns against field-team observations before proposing process changes, separating patterns that reflected real field conditions from patterns caused by incomplete records.",
+      "Engaged 30+ partner non-profits across Delhi NCR to source books and route them to communities in need.",
     ],
   },
 ];
@@ -200,6 +209,9 @@ export const EDUCATION: EducationItem[] = [
       "Modeled concurrent and distributed systems with SAT solvers, temporal-logic model checking, and Alloy/TLA+ specifications",
       "Implemented and compared classification and clustering methods, using PCA to test how feature selection affected model behavior",
       "Joined Dot Slash Club and completed interdisciplinary projects connecting computer science with Philosophy and Public Policy",
+      "Honours Dissertation (In Progress): Lightweight Machine Learning-based ransomware detection at the block-I/O layer in SSDs",
+      "Relevant Coursework: Computer Architecture, Systems Programming, Operating Systems, Applied Formal Methods, Data Structures & Algorithms, Theory of Computation, Cloud Computing, Advanced Database Systems, Complexity Theory",
+      "Scholarship Coverage: 100% tuition and residential expenses covered through competitive nationwide selection for academic merit and leadership",
     ],
   },
 ];
@@ -212,6 +224,9 @@ export const PRIOR_EDUCATION: PriorEducationItem[] = [
     details: [
       "Grades 6–12",
       "Led extracurricular activities and coordinated Atal Tinkering Labs; taught junior students to turn ideas into 3D-printed prototypes",
+      "Board Examinations: Class XII (CBSE, 2024) 75%; Class X (CBSE, 2022) 74%",
+      "Roles: Extra-Curricular Head; Student Coordinator, Atal Tinkering Labs (digital fabrication, microcontrollers, 3D prototyping)",
+      "Sports: Represented Jawahar Navodaya Vidyalaya, Ganderbal in badminton and athletics",
     ],
   },
 ];
@@ -260,6 +275,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     stack: ["C++", "perf_event_open", "RDTSCP", "Chart.js"],
     featured: true,
+    tags: ["software", "research"],
   },
   {
     title: "IPL Data Mining",
@@ -276,6 +292,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     stack: ["Python", "Data Analysis", "Data Visualization"],
     featured: true,
+    tags: ["business", "software"],
   },
   {
     title: "Personal Website & Portfolio",
@@ -296,6 +313,20 @@ export const PROJECTS: ProjectItem[] = [
     ],
     stack: ["Next.js", "TypeScript", "MDX", "Tailwind CSS", "LaTeX"],
     featured: true,
+    tags: ["software"],
+  },
+  {
+    title: "Formal Verification of Concurrent & Distributed Systems",
+    summary:
+      "Specified and verified concurrent protocols using Alloy, TLA+, temporal logic, and SAT solvers.",
+    description:
+      "Specified and verified concurrent protocols, modeling state transitions to check safety and liveness invariants with temporal logic. Utilized SAT solvers and Alloy relational logic to discover non-trivial corner-case race conditions and deadlock scenarios.",
+    status: "research",
+    highlights: ["2026 — Present", "Academic Project"],
+    links: [],
+    stack: ["Alloy", "TLA+", "Temporal Logic", "SAT Solvers"],
+    featured: false,
+    tags: ["research", "software"],
   },
 ];
 
@@ -313,6 +344,7 @@ export const RESEARCH: ResearchItem[] = [
     summary:
       "A co-authored piece for Deccan Herald on education policy and technology. Instruction is supposed to lead somewhere; this sits with what happens when it does not, and with the students expected to follow it anyway, especially when the language of the classroom is not the language of home.",
     featured: true,
+    tags: ["research"],
     links: [
       {
         label: "Deccan Herald",
@@ -329,6 +361,7 @@ export const RESEARCH: ResearchItem[] = [
     summary:
       "Field research with a thirteen-person team on how Taraksi silver filigree moved from a household craft into something that has to survive as commerce. We read the history, designed surveys and interviews, and sat with artisans. The story is not only one of progress: it is also about what remains, and what gets priced, once a practice has to live outside the house it grew up in.",
     featured: true,
+    tags: ["research", "business"],
     links: [
       {
         label: "Note",
@@ -345,12 +378,57 @@ export const RESEARCH: ResearchItem[] = [
     summary:
       "Summer research at {IIT Ropar} on SSD cache eviction, spatial prefetching for address-translation entries, and how ransomware write bursts collide with the cleanup a drive does in private. Along the way: a cache-order bug where newly loaded entries evicted one another before anything used them, and an open question about whether a targeted defense against that collision is a contribution in its own right.",
     featured: true,
+    tags: ["research", "software"],
     links: [
       {
         label: "Note",
         href: "/diary/the-entries-that-evict-each-other",
       },
     ],
+  },
+  {
+    title: "ML-Based Prefetching in SSD CMT",
+    year: "2026",
+    citationAuthors: "Sheikh Mohsin (Lead Author)",
+    kind: "preprint",
+    status: "in-progress",
+    summary:
+      "Developing an ML model at {IIT Ropar}'s Storage Systems Lab that predicts upcoming address-translation accesses and prefetches them into the SSD Cached Mapping Table (CMT).",
+    featured: false,
+    tags: ["research", "software"],
+  },
+  {
+    title:
+      "Lightweight Machine Learning-Based Ransomware Detection at the Block-I/O Layer in SSDs",
+    year: "2026",
+    citationAuthors: "Sheikh Mohsin",
+    kind: "thesis",
+    status: "in-progress",
+    summary:
+      "Honours dissertation in progress at {FLAME University} investigating lightweight machine learning-based ransomware detection at the block-I/O layer in solid-state drives.",
+    featured: false,
+    tags: ["research", "software"],
+  },
+  {
+    title: "Democratic Backsliding in India",
+    year: "2024",
+    citationAuthors: "Sheikh Mohsin",
+    kind: "interest",
+    status: "completed",
+    summary:
+      "Research paper at {FLAME University} analyzing press-freedom, electoral, and civil-liberties data from Freedom House and V-Dem.",
+    featured: false,
+    tags: ["research"],
+  },
+  {
+    title: "Editorial in a Kashmir Daily",
+    year: "2023",
+    citationAuthors: "Sheikh Mohsin",
+    kind: "interest",
+    status: "completed",
+    summary: "Published an editorial in a Kashmir daily.",
+    featured: false,
+    tags: ["research"],
   },
 ];
 
@@ -361,9 +439,12 @@ export const RESEARCH: ResearchItem[] = [
 export const SKILLS: Skills = {
   Languages: [
     "Python",
+    "C",
     "C++",
     "JavaScript",
+    "TypeScript",
     "SQL",
+    "Bash",
     "HTML/CSS",
     "LaTeX",
     "Markdown",
@@ -374,10 +455,23 @@ export const SKILLS: Skills = {
     "Data Mining",
     "Data Visualization",
     "Statistical Reasoning",
+    "Regression Modelling (OLS, Logistic)",
     "FTL/NAND flash internals",
+    "SimpleSSD 2.0",
+    "MQSim Architecture",
+    "Cache Eviction/Prefetching",
+    "Memory Hierarchy Profiling",
+    "Microbenchmarking",
     "Blockchain consensus (Raft, BFT)",
     "Hardware performance profiling",
     "Basic AWS",
+  ],
+  "Formal methods & theory": [
+    "Alloy",
+    "TLA+",
+    "Temporal Logic",
+    "SAT Solvers",
+    "Algorithm Design & Complexity Analysis",
   ],
   "Programming & tools": [
     "Git/GitHub",
@@ -386,12 +480,24 @@ export const SKILLS: Skills = {
     "Hyperledger Fabric",
     "perf_event_open",
     "RDTSCP",
+    "GDB",
+    "Valgrind",
+    "Next.js",
+    "MDX",
+    "Tailwind CSS",
+    "Chart.js",
   ],
+  "Business & analytics tools": ["MS Excel", "Power BI", "Canva"],
   Communication: [
     "Technical writing",
     "Research communication",
     "Analytical thinking",
     "Collaboration",
+    "Partner Outreach",
+    "Donor & Stakeholder Management",
+    "Market Research",
+    "Public Speaking & Event Hosting",
+    "Team Mentoring",
   ],
   "Spoken languages": ["English", "Hindi", "Urdu", "Kashmiri"],
 };
@@ -402,9 +508,18 @@ export const SKILLS: Skills = {
 
 export const LEADERSHIP: LeadershipItem[] = [
   {
+    organization: "Karta Scholars' Convocation",
+    roles: ["Lead MC"],
+    period: "May 2026",
+    tags: ["business"],
+    description:
+      "Served as one of two main MCs for the first multi-university Karta Scholars' Convocation at India Habitat Centre, New Delhi; hosted a 300+ guest, 13-hour programme from 8 AM to 9 PM and engaged board members and donors.",
+  },
+  {
     organization: "Karta Inter-University Workshops",
     roles: ["Technical Lead (Winter)", "Operations Lead (Summer)"],
     period: "Dec 2025; Jul 2026",
+    tags: ["business"],
     description:
       "Led technical operations during the five-day winter workshop and coordinated housing, food, events, and schedules for the summer workshop through the Karta Initiative India Foundation.",
   },
@@ -412,8 +527,17 @@ export const LEADERSHIP: LeadershipItem[] = [
     organization: "FLAME University — Karta Initiative",
     roles: ["University Leader"],
     period: "Aug 2024 — Present",
+    tags: ["business"],
     description:
       "Served as a peer representative for a cohort of more than 40 Karta Scholars, running weekly Sabhas and onboarding new scholars while maintaining records and escalating concerns to mentors.",
+  },
+  {
+    organization: "Community Non-profit",
+    roles: ["Fundraising & Finance Lead"],
+    period: "2022 — 2024",
+    tags: ["business"],
+    description:
+      "Raised INR 15 lakh+ for a community construction project from 200+ individual donors; managed project finances so every expense was paid when due, handled donor tracking, and maintained relationships with recurring donors and in-kind partners.",
   },
 ];
 
@@ -499,13 +623,20 @@ export const ORGANIZATIONS: Organization[] = [
   },
   {
     name: "Karta Inter-University Workshops",
-    aliases: ["FLAME University — Karta Initiative"],
+    aliases: [
+      "FLAME University — Karta Initiative",
+      "Karta Scholars' Convocation",
+    ],
     logo: "/logos/karta.svg",
     logoAspect: 1275 / 639,
     monogram: "K",
     color: "#c97a12",
     colorDark: "#f5b93f",
     href: "https://karta-initiative.org.in/",
+  },
+  {
+    name: "Community Non-profit",
+    monogram: "CN",
   },
 ];
 

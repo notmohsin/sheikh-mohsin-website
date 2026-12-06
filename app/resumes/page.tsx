@@ -50,12 +50,19 @@ export default async function ResumesPage() {
           </h1>
           <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
             One-page résumés tailored to each role. For my full experience,
-            research, and education,{" "}
+            research, and education, view my{" "}
+            <Link
+              href="/cv"
+              className="text-primary underline underline-offset-4"
+            >
+              web CV
+            </Link>{" "}
+            or{" "}
             <Link
               href="/cv.pdf"
               className="text-primary underline underline-offset-4"
             >
-              view my CV
+              PDF CV
             </Link>
             .
           </p>

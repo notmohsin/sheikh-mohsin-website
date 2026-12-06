@@ -180,10 +180,16 @@ export default function ProfileCard() {
         className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs text-muted-foreground"
       >
         <Link
+          href="/cv"
+          className="underline decoration-muted-foreground/30 underline-offset-4 hover:text-primary-readable"
+        >
+          CV
+        </Link>
+        <Link
           href="/pdf"
           className="underline decoration-muted-foreground/30 underline-offset-4 hover:text-primary-readable"
         >
-          full CV
+          CV (PDF)
         </Link>
         {MORE_PAGES.map(([href, label]) => (
           <Link

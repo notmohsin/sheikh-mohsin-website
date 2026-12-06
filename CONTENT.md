@@ -123,8 +123,10 @@ import Figure, { FigureRow } from "@/components/diary/figure";
   In `misc`, `{FLAME University}` becomes an organization mention and
   `[text](https://...)` a link.
 
-## CV (PDF on `/pdf` and terminal `cv`)
+## CV (`/cv`, PDF on `/pdf`, and terminal `cv`)
 
+- Web CV route: `/cv` reads directly from `lib/content/site.ts`
+- Web CV PDF: rebuild `public/cv-web.pdf` from `/cv` with `pnpm cv:web-pdf` (commit it)
 - LaTeX source: [`cv/cv.tex`](cv/cv.tex) (copy of [`SheikhMohsinResume.tex`](SheikhMohsinResume.tex))
 - Rebuild after edits: `pnpm cv:build` → updates `public/cv.pdf` (commit it)
 

@@ -271,3 +271,105 @@
     text-decoration: var(--shiki-light-text-decoration);
   }
 }
+
+@media screen {
+  .cv-filter-hidden {
+    display: none !important;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 9mm 11mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 7.4pt;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-document {
+    --background: #ffffff;
+    --foreground: #000000;
+    --card: #ffffff;
+    --card-foreground: #000000;
+    --primary: #000000;
+    --primary-readable: #000000;
+    --secondary: #000000;
+    --secondary-readable: #111111;
+    --accent: #000000;
+    --accent-readable: #000000;
+    --subtext: #1f2937;
+    --muted: #e5e7eb;
+    --muted-foreground: #374151;
+    --border: #9ca3af;
+    --input: #d1d5db;
+    color: #000000 !important;
+    font-size: 7.4pt;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+
+  .cv-document [style*="--org"] {
+    color: #000000 !important;
+  }
+
+  .cv-document img {
+    display: none !important;
+  }
+
+  .cv-document ul.list-disc > li {
+    position: relative;
+    list-style: none !important;
+  }
+
+  .cv-document ul.list-disc > li::before {
+    content: "•";
+    position: absolute;
+    left: -0.7rem;
+    color: #000000;
+    font-weight: 700;
+  }
+
+  .cv-document a {
+    color: #000000 !important;
+    text-decoration: underline;
+    text-underline-offset: 1.5px;
+    text-decoration-thickness: 0.6px;
+  }
+
+  .cv-document .cv-section-heading {
+    display: block !important;
+    width: 100%;
+    padding-bottom: 1pt !important;
+    margin-bottom: 2.5pt !important;
+    border-bottom: 0.75pt solid #000000 !important;
+    font-size: 9pt !important;
+    line-height: 1.15 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-document .cv-section-heading::after {
+    display: none !important;
+  }
+
+  .cv-document .cv-timeline-cell::before {
+    display: none !important;
+  }
+
+  .cv-document .cv-entry {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

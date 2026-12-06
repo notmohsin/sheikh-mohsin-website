@@ -11,6 +11,7 @@ const TABS = [
   { href: "/experience", label: "Experience", exact: false },
   { href: "/projects", label: "Projects", exact: false },
   { href: "/diary", label: "Diary", exact: false },
+  { href: "/cv", label: "CV", exact: false },
 ] as const;
 
 function isActive(pathname: string, href: string, exact: boolean) {
@@ -24,12 +25,12 @@ export default function SiteTabs() {
   const pathname = usePathname();
 
   return (
-    <div className="sticky top-0 z-40 bg-background pt-2 sm:pt-0">
+    <div className="sticky top-0 z-40 bg-background pt-2 sm:pt-0 print:hidden">
       <nav
         aria-label="Sections"
         className="flex items-center gap-2 border border-b-0 border-input/70 bg-card px-2 py-2 sm:rounded-t-3xl sm:px-4"
       >
-        <ul className="flex min-w-0 gap-1 overflow-x-auto [scrollbar-width:none]">
+        <ul className="flex min-w-0 gap-0.5 overflow-x-auto [scrollbar-width:none] sm:gap-1">
           {TABS.map((tab) => {
             const active = isActive(pathname, tab.href, tab.exact);
             return (
@@ -38,7 +39,7 @@ export default function SiteTabs() {
                   href={tab.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "block whitespace-nowrap rounded-xl px-2.5 py-2 text-xs font-medium transition-colors sm:px-4 sm:text-[0.8125rem]",
+                    "block whitespace-nowrap rounded-xl px-2 py-1.5 text-[11px] font-medium transition-colors sm:px-4 sm:py-2 sm:text-[0.8125rem]",
                     active ?
                       "bg-primary text-primary-foreground"
                     : "text-subtext hover:bg-input/30 hover:text-foreground",

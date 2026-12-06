@@ -98,6 +98,10 @@ export function buildSitemapEntries({
       lastModified: dateStringToUtcDate(SEO.updatedAt),
     },
     {
+      url: `${SEO.url}/cv`,
+      lastModified: dateStringToUtcDate(SEO.updatedAt),
+    },
+    {
       url: `${SEO.url}/cv.pdf`,
       lastModified: cvLastModified,
     },

@@ -64,6 +64,18 @@ export default function PDFPage() {
               →
             </span>
           </Button>
+          <span
+            aria-hidden="true"
+            className="h-4 border-l border-border"
+          />
+          <Button
+            nativeButton={false}
+            render={<Link href="/cv" />}
+            variant="link"
+            className="text-xs"
+          >
+            <span className="underline">./cv (web)</span>
+          </Button>
         </nav>
         <div className="flex items-center gap-2">
           <div className="flex">

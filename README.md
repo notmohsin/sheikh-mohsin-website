@@ -48,6 +48,14 @@ The generated PDF is copied to `public/cv.pdf`. It is committed, not ignored,
 because Vercel has no LaTeX toolchain; commit it together with the `cv.tex`
 change.
 
+The interactive web CV lives at `/cv` (sourced from `lib/content/site.ts`), and
+its printable PDF snapshot (`public/cv-web.pdf`) is generated via headless
+Chromium (`/usr/bin/chromium`) and committed alongside `public/cv.pdf`:
+
+```bash
+pnpm cv:web-pdf
+```
+
 ## Role-specific résumés
 
 Sources live in `cv/resumes/<role>.tex` and share `cv/resumes/resume-layout.tex`

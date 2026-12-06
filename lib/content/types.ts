@@ -50,6 +50,8 @@ export interface LinkItem {
   href: string;
 }
 
+export type CvRoleTag = "research" | "software" | "business";
+
 export interface ResearchItem {
   title: string;
   year: string;
@@ -61,6 +63,7 @@ export interface ResearchItem {
   contribution?: string;
   result?: string;
   links?: LinkItem[];
+  tags?: CvRoleTag[];
 }
 
 export interface EducationItem {
@@ -98,6 +101,7 @@ export interface ExperienceItem {
   description: string[];
   compact?: boolean;
   textLinks?: ExperienceTextLink[];
+  tags?: CvRoleTag[];
 }
 
 export interface ProjectItem {
@@ -113,6 +117,7 @@ export interface ProjectItem {
   featured?: boolean;
   /** Optional cover image shown at the top of the card (file in /public). */
   cover?: CoverImage;
+  tags?: CvRoleTag[];
 }
 
 export interface CoverImage {
@@ -134,6 +139,7 @@ export interface LeadershipItem {
   roles: string[];
   period: string;
   description?: string;
+  tags?: CvRoleTag[];
 }
 
 export type Skills = Record<string, string[]>;
