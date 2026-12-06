@@ -205,7 +205,7 @@ export const EDUCATION: EducationItem[] = [
     location: "Pune, India",
     degree: "B.Sc. Computer Science & Business Analytics (Full Scholarship)",
     details: [
-      "Cumulative GPA: 7.65/10",
+      "Cumulative GPA: 7.61/10",
       "Modeled concurrent and distributed systems with SAT solvers, temporal-logic model checking, and Alloy/TLA+ specifications",
       "Implemented and compared classification and clustering methods, using PCA to test how feature selection affected model behavior",
       "Joined Dot Slash Club and completed interdisciplinary projects connecting computer science with Philosophy and Public Policy",
